@@ -1,0 +1,8 @@
+# Separate Linux GPU environment (Python 3.14.4). Install the matching CUDA wheel of torch first.
+numpy==2.5.3
+scipy==1.18.1
+-r 03_Models/QLSTM/FastQLSTM_Engine/requirements.txt
+custatevec-cu12==1.14.0
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cuda-runtime-cu12==12.9.79
+nvidia-cuda-nvrtc-cu12==12.9.86

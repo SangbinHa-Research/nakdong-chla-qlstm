@@ -1,0 +1,93 @@
+{
+  "version": "nakdong-inputs-v2",
+  "scope": "M1 and M2 Training and Validation inputs",
+  "model_config_sha256": {
+    "M1_Confirm_Config.json": "db62eccbfc812f3a902625c78face4cfe85c1bfdfae62b024af16f36a37b5c6e",
+    "M1_Optimize_v2_Config.json": "c880cbe3625b39e6b275f8082ce4ac732e404b4d1e3b9c0576f20bc8e2166b31",
+    "M2_Confirm_Config.json": "ba4f0c857c12ae59ef4371b6139a77ef4d51154cc114491fea14def89e0090f9"
+  },
+  "lookback": 24,
+  "horizons": [
+    1,
+    6,
+    12,
+    24
+  ],
+  "seeds": [
+    20261012,
+    20261013,
+    20261014,
+    20261015,
+    20261016
+  ],
+  "split_by": "Target_Time",
+  "splits": {
+    "Training": [
+      "2013-11-11 12:00:00",
+      "2021-12-31 23:00:00"
+    ],
+    "Validation": [
+      "2022-01-01 00:00:00",
+      "2023-12-31 23:00:00"
+    ],
+    "Test": [
+      "2024-01-01 00:00:00",
+      "2025-12-29 11:00:00"
+    ]
+  },
+  "input_dimensions": {
+    "M1": 6,
+    "M2": 6
+  },
+  "sample_policy": "all_Kalman24x6_complete_future_Raw_valid_per_horizon",
+  "scaler_fit": "Training_only",
+  "order": {
+    "policy": "common_index_station_time_order",
+    "shuffle": false,
+    "drop_last": false,
+    "num_workers": 0
+  },
+  "qlstm": {
+    "n_qubits": 4,
+    "circuit_depth": 1,
+    "hidden_dim": 4,
+    "entanglement_offsets": [
+      1
+    ],
+    "output_dim": 1
+  },
+  "qlstm_pilot": {
+    "batch_size": 512,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "clip_norm": 1.0,
+    "dtype": "float32"
+  },
+  "batch_evidence": {
+    "models": [
+      "M2"
+    ],
+    "horizon": 1,
+    "seed": 20261012,
+    "train_samples": 895280,
+    "validation_samples": 168507,
+    "epochs": 1,
+    "optimality_claim": false
+  },
+  "epoch_stop": {
+    "min_epochs": 20,
+    "patience": 20,
+    "relative_improvement": 0.001
+  },
+  "checkpoint": {
+    "interval_work_seconds": 300,
+    "at_epoch_end": true,
+    "at_phase_boundary": true,
+    "rework_target_seconds": 1800,
+    "best_separate_from_last": true
+  },
+  "max_concurrent_gpu_training": 1,
+  "test": "SEALED",
+  "final_training_enabled": false,
+  "study_protocol_sha256": "9d110c8e428ffa145672eae436f0b644d7c3edface35b0fa771b33e74f14544e"
+}

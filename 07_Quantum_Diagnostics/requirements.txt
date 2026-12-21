@@ -1,0 +1,4 @@
+# Versions recorded for the independent circuit run (3.13) and the noise rerun (3.12).
+numpy==2.4.4 ; python_version >= "3.13"
+numpy==2.5.4 ; python_version < "3.13"
+scipy==1.17.1

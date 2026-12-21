@@ -1,0 +1,3 @@
+# Only for a new DeepLSTM search in the GPU environment.
+-r requirements-gpu.txt
+optuna==4.4.0

@@ -1,0 +1,24 @@
+{
+  "model": "M1",
+  "stage": 9,
+  "test": "SEALED",
+  "horizons": [1, 6, 12, 24],
+  "seeds": [20261012, 20261013, 20261014, 20261015, 20261016],
+  "ranks": [1, 2, 3],
+  "queue_order": "seed_then_horizon_then_rank",
+  "input_dim": 6,
+  "lookback": 24,
+  "shuffle": false,
+  "drop_last": false,
+  "optimizer": "AdamW",
+  "loss": "Training_scaled_target_MSE",
+  "metric": "19_station_original_unit_Validation_Macro_RMSE",
+  "epoch_stop": {
+    "min_epochs": 20,
+    "patience": 20,
+    "relative_improvement": 0.001
+  },
+  "checkpoint_interval_work_seconds": 300,
+  "selection": "lowest mean of 5 seed best Validation Macro-RMSE; exact tie sample SD, parameter count, training work seconds, HPO rank",
+  "max_concurrent_gpu_training": 1
+}

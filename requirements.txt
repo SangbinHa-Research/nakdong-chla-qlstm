@@ -1,0 +1,5 @@
+# Python 3.13.12. Recompute Test metrics, compare workbooks and prepare station inputs.
+numpy==2.4.4
+pandas==3.0.2
+openpyxl==3.1.5
+XlsxWriter==3.2.9

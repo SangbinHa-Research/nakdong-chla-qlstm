@@ -1,0 +1,4 @@
+torch==2.12.1
+pennylane==0.45.0
+pennylane-lightning==0.45.0
+pennylane-lightning-gpu==0.45.0

@@ -1,0 +1,42 @@
+{
+  "version": "M2-confirm-v1",
+  "model": "M2",
+  "stage": 9,
+  "confirm_training_enabled": true,
+  "test": "SEALED",
+  "horizons": [
+    1,
+    6,
+    12,
+    24
+  ],
+  "seeds": [
+    20261012
+  ],
+  "lookback": 24,
+  "input_dim": 6,
+  "n_qubits": 4,
+  "circuit_depth": 1,
+  "hidden_dim": 4,
+  "entanglement_offsets": [
+    1
+  ],
+  "batch_size": 512,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "clip_norm": 1.0,
+  "dtype": "float32",
+  "shuffle": false,
+  "drop_last": false,
+  "sample_policy": "all_eligible_Kalman24x6_and_future_Raw_per_horizon",
+  "save_interval_seconds": 300,
+  "epoch_stop": {
+    "min_epochs": 20,
+    "patience": 20,
+    "relative_improvement": 0.001
+  },
+  "max_epochs": null,
+  "queue_order": "horizon_then_seed",
+  "max_gpu_jobs": 1,
+  "review_gpu_days": 14
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "release_status": "LOCKED_VERIFIED",
+  "created_utc": "2026-10-13T07:10:10.273605+00:00",
+  "final_tree_sha256": "6f4688efa40aa3b2c42777adc272efca3f1cc3b183c38784e87c719dff8daa30",
+  "scope": "M2 model replay and training inputs for the Nakdong River study.",
+  "note": "The release status, creation date and final_tree_sha256 identify the archived study build. The distribution fields cover the files delivered here, excluding this manifest.",
+  "distribution_files": {
+    "README.md": {
+      "bytes": 2198,
+      "sha256": "f8c675798ec979619b59ef7455737a2ec6fbcca2b112beb9d3fd7634afeaf246"
+    },
+    "__init__.py": {
+      "bytes": 252,
+      "sha256": "9a89ae79bba78ae31cb52c874c20de86673ec62fa7e8005b9531ba836ca77971"
+    },
+    "backend.py": {
+      "bytes": 192,
+      "sha256": "1d7eb2b50f6361b31b7dbbf1d89a09d33c26a0ffdbd0b109fd6fb246033c09ac"
+    },
+    "classical_encoder.py": {
+      "bytes": 2972,
+      "sha256": "fb46fb9cf3a0e477a636f680b64bb70259644aeca31b698c1ec9dcf019603fc5"
+    },
+    "config.py": {
+      "bytes": 359,
+      "sha256": "d8c585f9059c3fb7765d7a8cc23871265d66fe566e1f41909d8aa3e3c8ea4ab4"
+    },
+    "qlstm_cell.py": {
+      "bytes": 8871,
+      "sha256": "b5aa189e7d8fe51f10bb3cb24101b5100dc57c0c88f4571ea137e4e52cbfb9cf"
+    },
+    "qlstm_engine.py": {
+      "bytes": 5858,
+      "sha256": "9e945ea639aade3e6c328afde10698ca3e840b92c9ed1082e5946c3bd3b2d7a3"
+    },
+    "quantum_layer.py": {
+      "bytes": 7043,
+      "sha256": "6e7a4f39bff98f3513add2bdaec4384827c0ef4b8134769f9a46f1d31df65bd5"
+    },
+    "requirements.txt": {
+      "bytes": 92,
+      "sha256": "0c782fca3987d83ab4e73a208a79b4ce017ae831c65967b252610498ac18224f"
+    },
+    "statevector_cuda.py": {
+      "bytes": 6892,
+      "sha256": "b6269b53a2c92f25e9ad9fd0ac2d08038d459fe3f06210369dbe94b8e1555f1f"
+    }
+  },
+  "distribution_tree_sha256": "ec9a1ab3dab0a66cddc83c61dbc95aa88bc5af895b92b23a6c5c93acf7fdc0ca"
+}

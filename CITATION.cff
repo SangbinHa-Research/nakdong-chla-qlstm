@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: Please cite this software version when using the code. Cite the companion dataset separately when using
+  the data.
+type: software
+title: Compact quantum recurrent networks with analytically tractable circuits for river chlorophyll-a forecasting
+version: 1.0.0
+date-released: '2026-12-22'
+license: MIT
+authors:
+- family-names: Ha
+  given-names: Sangbin
+  affiliation: Gyeongsang National University
+- family-names: Waqas
+  given-names: Muhammad
+  affiliation: Gyeongsang National University
+- family-names: Park
+  given-names: Jongeun
+  affiliation: Independent Researcher, Uiwang, Republic of Korea
+- family-names: Kim
+  given-names: Sang Min
+  affiliation: Gyeongsang National University
+repository-code: https://github.com/SangbinHa-Research/nakdong-chla-qlstm
+abstract: This software compares DeepLSTM and a simulated four-qubit quantum long short-term memory network (QLSTM)
+  for chlorophyll-a forecasting at 19 stations in the Nakdong River basin, Republic of Korea. The models use 24
+  hours of observations to make forecasts 1, 6, 12 and 24 hours ahead. The package includes data preparation, the
+  two model implementations, training and evaluation scripts, and quantum circuit diagnostics. The evaluation tools
+  recompute independent test scores from archived predictions and support replay of the selected checkpoints. The
+  data and model weights are distributed separately.
+keywords:
+- chlorophyll-a
+- Nakdong River basin
+- water quality
+- DeepLSTM
+- quantum long short-term memory
+- time series forecasting

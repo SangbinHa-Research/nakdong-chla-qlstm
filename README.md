@@ -2,6 +2,12 @@
 
 This package compares DeepLSTM (M1) and a simulated four-qubit QLSTM (M2) at 19 stations. Each model receives the same 24 hourly measurements of six Kalman-processed variables and predicts observed chlorophyll-a at 1, 6, 12 or 24 hours ahead. The shared comparison seed is 20261012. DeepLSTM also has four additional runs per horizon.
 
+## Software and data
+
+[Version 1.0.0](https://github.com/SangbinHa-Research/nakdong-chla-qlstm/releases/tag/v1.0.0) contains the research software. See [CITATION.cff](CITATION.cff) for the authors and citation details. The [MIT License](LICENSE) covers the software in this repository.
+
+The [companion dataset](https://doi.org/10.5281/zenodo.25457830) has a separate DOI, `10.5281/zenodo.25457830`. The DOI resolves once the data record is published. The observations, model weights and predictions are subject to the terms of that record. Please cite the data separately if you use them.
+
 ## Verify the reported Test scores on a CPU
 
 Place the extracted data in `Zenodo2` next to this code directory. Run the commands below from the code root, using a fresh Python 3.13 environment. For another data location, replace `../Zenodo2` in the commands. Scripts that accept `--data` also use `NAKDONG_DATA` when that argument is omitted. Each output directory must be new and outside the code and data directories. Use a different run name when repeating a command.
